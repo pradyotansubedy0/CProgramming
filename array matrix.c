@@ -1,4 +1,4 @@
-//wap to sum 2 matrix of different rows and columns 
+//wap to sum 2 matrix of different rows and columns 2083-09-05
 
 #include <stdio.h>
 int main(){
